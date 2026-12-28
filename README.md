@@ -1,20 +1,32 @@
-<p align="right">
-  <a href="https://space.twiink.cn"><img src="./assets/link-zh-site.png" alt="个人网站" width="92" height="28" /></a>
-  &nbsp;
-  <a href="./README.en.md" lang="en" hreflang="en"><img src="./assets/link-zh-language.png" alt="English" width="81" height="28" /></a>
-</p>
+<p><img src="./assets/greeting-en.png" alt="Hi, I’m Twiink" width="258" height="57" /></p>
 
-<p align="center">
-  <img src="./assets/cover.png" alt="Make the hard parts feel ordinary. 手写标题下，小羊拉着装满工具的车。" width="100%" />
-</p>
-
-<p align="center">
+<p>
   <picture>
-    <source media="(max-width: 880px)" srcset="https://raw.githubusercontent.com/Twiink/Twiink/main/assets/handdrawn-zh-mobile.png" />
-    <img src="./assets/handdrawn-zh-desktop.png" alt="无边框手绘漫画。小羊和机器人回查 Agent 的工具调用记录，关键步骤由人确认。用关键词和向量查资料，把漏检和答偏放进评测集。小羊试用扫码控大屏，检查安装回滚，跑通界面、接口和部署。最小复现和回归测试完成后，把修复交回上游。" width="100%" />
+    <source media="(max-width: 880px)" srcset="https://raw.githubusercontent.com/Twiink/Twiink/main/assets/reading-sheep-mobile.png" />
+    <img align="right" src="./assets/reading-sheep-desktop.png" alt="A sheep with round glasses studies an open notebook through a magnifying glass." />
   </picture>
+  I write code and draw a little. A lot of what I make starts with “What if I tried this?”
 </p>
 
-<p align="right">
-  <a href="https://github.com/search?q=author%3ATwiink+is%3Apr+is%3Amerged+is%3Apublic&amp;type=pullrequests"><img src="./assets/link-zh-upstream.png" alt="查看开源修复" width="126" height="28" /></a>
+<p>
+  Sometimes that turns into a small website or a tool I wanted for myself. Other times, I give an AI agent a task and see how far I can get it to go.
+</p>
+
+<p>
+  My favorite moment is when I can finally say, “It works!” If anything here catches your eye, feel free to say hi.
+</p>
+
+<!-- Stack icons from Devicon v2.17.0. See assets/stack/LICENSE. -->
+<p>
+  <img src="./assets/stack/typescript.svg" alt="TypeScript" title="TypeScript" width="25" height="25" />&nbsp;&nbsp;
+  <img src="./assets/stack/react.svg" alt="React" title="React" width="25" height="25" />&nbsp;&nbsp;
+  <img src="./assets/stack/vuejs.svg" alt="Vue.js" title="Vue.js" width="25" height="25" />&nbsp;&nbsp;
+  <img src="./assets/stack/python.svg" alt="Python" title="Python" width="25" height="25" />&nbsp;&nbsp;
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="25" height="25" />&nbsp;&nbsp;
+  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="25" height="25" />
+</p>
+
+<p>
+  <a href="https://space.twiink.cn">Website</a> ·
+  <a href="https://github.com/search?q=author%3ATwiink+is%3Apr+is%3Amerged+is%3Apublic&amp;type=pullrequests">Open source</a>
 </p>
